@@ -1,0 +1,27 @@
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                                                                              ║
+║          🔒 InCloud GitHub Scanner - AI API Key Scan Report                   ║
+║                                                                              ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+📋 Scan Information
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  🎯 Scan Type:     🤖 Auto Search AI Projects
+  ⏱️  Start Time:    2027-01-01 04:58:34
+  ⏱️  End Time:      2027-01-01 04:58:39
+  ⏳ Duration:      4s
+  ✅ Issues Found:  0
+  📦 Repositories:  0
+
+✅ No sensitive information leakage detected!
+
+Scan completed, all clear.
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                                                                              ║
+║                 ✅ Report Generated - Please Address Issues Promptly          ║
+║                                                                              ║
+║  Generated: 2027-01-01 04:58:39                                              ║
+║  Location: ./scan_reports/scan_report_20270101_045839.txt                    ║
+║                                                                              ║
+╚══════════════════════════════════════════════════════════════════════════════╝
